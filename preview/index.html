@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Punto Rojo Lab — Objetos · El Lab · Cuaderno</title>
+<meta name="description" content="Punto Rojo Lab. Un laboratorio independiente de ideas, identidad y comunicación. Objetos que también se llevan puestos.">
+<style>
+:root{--negro:#101010;--hueso:#f4f1eb;--rojo:#e32636;--gris:#8a857d;--linea:#2b2b2b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--negro);color:var(--hueso);font-family:Helvetica,Arial,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;background:rgba(16,16,16,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea);z-index:10}
+.nav{max-width:1180px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:18px 24px;gap:16px;flex-wrap:wrap}
+.logo{font-weight:700;letter-spacing:.14em;font-size:15px}
+.logo span{color:var(--rojo)}
+nav{display:flex;gap:26px;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+nav a:hover{color:var(--rojo)}
+main{max-width:1180px;margin:auto;padding:0 24px}
+.hero{padding:88px 0 64px;border-bottom:1px solid var(--linea)}
+.hero h1{font-size:clamp(44px,9vw,112px);line-height:.95;letter-spacing:-.02em;text-transform:uppercase}
+.hero h1 .rojo{color:var(--rojo)}
+.hero p{margin-top:26px;font-size:clamp(17px,2.4vw,22px);color:#d8d2c8;max-width:640px}
+section{padding:72px 0;border-bottom:1px solid var(--linea)}
+.num{color:var(--rojo);font-size:13px;letter-spacing:.3em}
+h2{font-size:clamp(30px,5vw,52px);text-transform:uppercase;letter-spacing:.02em;margin:8px 0 14px}
+.intro{color:#d8d2c8;max-width:620px;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.card{background:#171717;border:1px solid var(--linea)}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.card .body{padding:20px}
+.card h3{font-size:20px;text-transform:uppercase;letter-spacing:.06em}
+.card .desc{color:#c9c3b8;font-size:15px;margin:10px 0 16px}
+.precio{font-weight:700;letter-spacing:.08em}
+.precio small{display:block;color:var(--gris);font-weight:400;letter-spacing:0;margin-top:2px}
+.btn{display:inline-block;margin-top:16px;background:var(--rojo);color:#fff;padding:12px 22px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;border:0;cursor:pointer}
+.btn:hover{background:#c41725}
+.btn.ghost{background:transparent;border:1px solid var(--hueso);color:var(--hueso);margin-left:8px}
+dialog{background:#171717;color:var(--hueso);border:1px solid var(--linea);max-width:860px;width:92vw;padding:0}
+dialog::backdrop{background:rgba(0,0,0,.8)}
+dialog .cols{display:grid;grid-template-columns:1fr 1fr}
+dialog img{width:100%;height:100%;object-fit:cover;display:block}
+dialog .body{padding:30px}
+dialog h3{font-size:28px;text-transform:uppercase}
+dialog .desc{color:#c9c3b8;margin:14px 0}
+dialog ul{list-style:none;color:#c9c3b8;font-size:14px;margin:14px 0}
+dialog li{padding:6px 0;border-top:1px solid var(--linea)}
+.cerrar{position:absolute;top:10px;right:14px;background:none;border:0;color:var(--hueso);font-size:26px;cursor:pointer}
+.manifiesto{font-size:clamp(22px,3.6vw,36px);line-height:1.35;max-width:880px}
+.manifiesto .rojo{color:var(--rojo)}
+.nota{margin-top:30px;color:#c9c3b8;max-width:640px}
+.cuaderno{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+.apunte{border:1px solid var(--linea);background:#171717}
+.apunte img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;display:block}
+.apunte .body{padding:18px}
+.apunte .fecha{color:var(--rojo);font-size:11px;letter-spacing:.25em;text-transform:uppercase}
+.apunte h3{margin:8px 0 6px;font-size:18px}
+.apunte p{color:#c9c3b8;font-size:14px}
+.contacto a.grande{display:block;font-size:clamp(22px,4vw,38px);padding:18px 0;border-top:1px solid var(--linea)}
+.contacto a.grande:hover{color:var(--rojo)}
+footer{max-width:1180px;margin:auto;padding:36px 24px 56px;color:var(--gris);font-size:12px;letter-spacing:.18em;text-transform:uppercase;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:700px){dialog .cols{grid-template-columns:1fr}nav{gap:16px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#inicio">PUNTO <span>ROJO</span> LAB</a>
+<nav>
+<a href="#objetos">01 Objetos</a>
+<a href="#lab">02 El Lab</a>
+<a href="#cuaderno">03 Cuaderno</a>
+<a href="#contacto">04 Contacto</a>
+</nav>
+</div></header>
+<main id="inicio">
+<div class="hero">
+<h1>Pensar.<br>Crear.<br><span class="rojo">Comunicar.</span></h1>
+<p>Un laboratorio independiente de ideas, identidad y comunicación. Objetos que también se llevan puestos.</p>
+</div>
+
+<section id="objetos">
+<div class="num">01</div>
+<h2>Objetos</h2>
+<p class="intro">Ideas que también se llevan puestas. Cada objeto tiene su ficha: imágenes, descripción, precio y compra.</p>
+<div class="grid" id="grid-objetos"></div>
+</section>
+
+<section id="lab">
+<div class="num">02</div>
+<h2>El Lab</h2>
+<p class="manifiesto">No somos una agencia. Somos un laboratorio. <span class="rojo">Primero comprender. Después, decidir qué hacer.</span> Sin magia. Sin milagros. Sin recetas universales.</p>
+<p class="nota">35 años de experiencia en comunicación, moda, belleza e imagen. Una herramienta puede producir. Pero saber qué merece la pena crear es otra historia: el criterio, la sensibilidad, el gusto y las decisiones siguen siendo humanos.</p>
+</section>
+
+<section id="cuaderno">
+<div class="num">03</div>
+<h2>Cuaderno</h2>
+<p class="intro">El taccuino abierto del laboratorio: bocetos, estudios, pruebas e ideas todavía sin realizar.</p>
+<div class="cuaderno" id="grid-cuaderno"></div>
+</section>
+
+<section id="contacto" class="contacto">
+<div class="num">04</div>
+<h2>Contacto</h2>
+<a class="grande" href="mailto:holapuntorojolab@gmail.com">holapuntorojolab@gmail.com</a>
+<a class="grande" href="https://www.instagram.com/contyeugo" target="_blank" rel="noopener">Instagram ↗</a>
+</section>
+</main>
+<footer><span>© Punto Rojo Lab</span><span>Punto y aparte.</span></footer>
+
+<dialog id="ficha"><button class="cerrar" onclick="document.getElementById('ficha').close()">×</button><div class="cols" id="ficha-cols"></div></dialog>
+
+<script>
+/* Para añadir un objeto nuevo basta copiar un bloque de esta lista y cambiar sus datos. */
+const OBJETOS = [
+ {
+  id:"01-cabeza", nombre:"01 · Cabeza",
+  desc:"La cabeza como espacio de trabajo. El punto rojo, dentro.",
+  precio:"Precio por definir", detalle:"Camiseta unisex · Cuello redondo · Corte regular · 100% algodón ring spun · Estampación frontal y trasera",
+  img:"img/cabeza-frente.jpg", img2:"img/cabeza-espalda.jpg", ficha:"img/cabeza-ficha.jpg", compra:""
+ },
+ {
+  id:"02-puntorojo", nombre:"02 · Punto Rojo",
+  desc:"Solo el punto. Nada más que decir.",
+  precio:"Precio por definir", detalle:"Camiseta unisex · Cuello redondo · Corte regular · 100% algodón ring spun · Estampación frontal y trasera",
+  img:"img/punto-frente.jpg", img2:"img/punto-espalda.jpg", ficha:"img/punto-ficha.jpg", compra:""
+ },
+ {
+  id:"03-life", nombre:"03 · Life",
+  desc:"(LIFE). Life is short? No. Is a shirt!",
+  precio:"Precio por definir", detalle:"Camiseta unisex · Cuello redondo · Corte regular · 100% algodón ring spun · Estampación frontal y trasera",
+  img:"img/life-frente.jpg", img2:"img/life-espalda.jpg", ficha:"img/life-ficha.jpg", compra:""
+ }
+];
+/* Para añadir un apunte al Cuaderno basta copiar un bloque de esta lista. */
+const CUADERNO = [
+ {fecha:"Estudio", titulo:"Ficha técnica 01 · Cabeza", texto:"Medidas, posiciones y especificaciones antes de producir.", img:"img/cabeza-ficha.jpg"},
+ {fecha:"Estudio", titulo:"Ficha técnica 02 · Punto Rojo", texto:"El punto, medido al milímetro.", img:"img/punto-ficha.jpg"},
+ {fecha:"Estudio", titulo:"Ficha técnica 03 · Life", texto:"Frente, espalda y la frase que lo cambia todo.", img:"img/life-ficha.jpg"}
+];
+const grid=document.getElementById('grid-objetos');
+OBJETOS.forEach((o,i)=>{
+ const d=document.createElement('article');d.className='card';
+ d.innerHTML=`<img src="${o.img}" alt="${o.nombre}"><div class="body"><h3>${o.nombre}</h3><p class="desc">${o.desc}</p><div class="precio">${o.precio}</div><button class="btn" onclick="abrir(${i})">Ver ficha</button></div>`;
+ grid.appendChild(d);
+});
+function abrir(i){
+ const o=OBJETOS[i];
+ const compra=o.compra?`<a class="btn" href="${o.compra}" target="_blank" rel="noopener">Comprar</a>`
+   :`<a class="btn" href="mailto:holapuntorojolab@gmail.com?subject=${encodeURIComponent('Quiero el objeto '+o.nombre)}">Pedir este objeto</a>`;
+ document.getElementById('ficha-cols').innerHTML=
+  `<img src="${o.img2}" alt="${o.nombre} espalda"><div class="body"><h3>${o.nombre}</h3><p class="desc">${o.desc}</p><ul><li>${o.detalle}</li><li>Tallas: por confirmar</li></ul><div class="precio">${o.precio}<small>Compra directa, sin intermediarios.</small></div>${compra}<a class="btn ghost" href="${o.ficha}" target="_blank" rel="noopener">Ficha técnica</a></div>`;
+ document.getElementById('ficha').showModal();
+}
+const gc=document.getElementById('grid-cuaderno');
+CUADERNO.forEach(a=>{
+ const d=document.createElement('article');d.className='apunte';
+ d.innerHTML=`<img src="${a.img}" alt="${a.titulo}"><div class="body"><div class="fecha">${a.fecha}</div><h3>${a.titulo}</h3><p>${a.texto}</p></div>`;
+ gc.appendChild(d);
+});
+</script>
+</body>
+</html>
